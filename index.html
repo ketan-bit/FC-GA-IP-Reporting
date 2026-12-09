@@ -225,6 +225,7 @@ date,platform,client,account,campaign,campaign_type,spend,impressions,reach,clic
 2026-12-07,Meta,Iron,Iron 2,SFM // Iron 2 | Engagement Campaign,Engagement,4.35,525,473,209,1,0,0,0,0,293,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 2026-12-07,Google,Iron,Iron Google Ads,Iron Protocol | Branded Search | No Target ROAS,Search,45.33,13,0,7,7,0,0.0,0.0,0,0,0,,,,,,,,,,,,,,,
 2026-12-07,Google,Iron,Iron Google Ads,Iron Protocol | Search | Non Brand,Search,37.97,131,0,5,5,0,0.0,0.0,0,0,0,,,,,,,,,,,,,,,
+2026-12-08,Google,Aminos,Aminos Google Ads,Glow Aminos | Branded Search,Search,83.53,32,0,16,16,0,3.0,346.24,0,0,0,,,,,,,,,,,,,,,
 2026-12-08,Google,Flawless,Flawless Google Ads,Flawless | Branded Search | Target ROAS (Not Set),Search,238.34,106,0,68,68,0,6.0,1038.49,0,0,0,,,,,,,,,,,,,,,
 2026-12-08,Google,Iron,Iron Google Ads,Iron Protocol | Branded Search | No Target ROAS,Search,34.3,23,0,6,6,0,0.0,0.0,0,0,0,,,,,,,,,,,,,,,
 2026-12-08,Google,Iron,Iron Google Ads,Iron Protocol | Search | Non Brand,Search,95.98,215,0,8,8,0,0.0,0.0,0,0,0,,,,,,,,,,,,,,,
@@ -472,7 +473,7 @@ date,platform,client,account,campaign,campaign_type,spend,impressions,reach,clic
       <li>Meta reported purchases without a purchase value on 26–27 Nov (Flawless 2 and Aminos 1), so ROAS for those days is understated.</li>
       <li>“Today”, “Yesterday”, “Last 7 days”, “This week” and the other ranges count back from the latest date in the data, not from the calendar: “Today” is the latest day in the uploaded exports. The previous period is the same number of days just before the chosen range.</li>
       <li>The attribution window switch uses Meta's “Compare attribution settings” columns (all conversions). “Default” is each campaign's own setting, which for sales and lead campaigns is 7-day click, 1-day view or 1-day engaged-view. The windows overlap, so the single windows don't add up to the default. Spend, impressions and clicks don't change with the window.</li>
-      <li>Google Ads comes from Google Ads campaign reports: “Flawless Google Ads” (Branded Search, 9 Nov – 8 Dec 2026) and “Iron Google Ads” (Branded Search and Non Brand Search, 16 Nov – 8 Dec 2026). Google reports the Iron Non Brand campaign as missing a Google tag on the website, so its conversions may not be tracked. Its conversions and conversion value count as purchases and purchase value, using Google's own conversion settings, and its clicks count as link clicks. Google has no Meta attribution windows, so it is left out when a window other than Default is chosen.</li>
+      <li>Google Ads comes from Google Ads campaign reports: “Flawless Google Ads” (Branded Search, 9 Nov – 8 Dec 2026) and “Iron Google Ads” (Branded Search and Non Brand Search, 16 Nov – 8 Dec 2026) and “Aminos Google Ads” (Glow Aminos Branded Search, 8 Dec 2026 only). Google reports the Iron Non Brand campaign as missing a Google tag on the website, so its conversions may not be tracked. Its conversions and conversion value count as purchases and purchase value, using Google's own conversion settings, and its clicks count as link clicks. Google has no Meta attribution windows, so it is left out when a window other than Default is chosen.</li>
       <li>Google Ads data runs to 8 Dec and Meta data to 7 Dec, so “Today” (the latest date) shows only Google for now.</li>
     </ul>
   </details>
@@ -893,7 +894,7 @@ dash.draw('campTable', (tb) => {
 });
 </script>
 
-<p class="ad-foot">Data: Meta Ads Manager exports, 8 Nov – 7 Dec 2026; Google Ads campaign reports (Flawless and Iron), 9 Nov – 8 Dec 2026.</p>
+<p class="ad-foot">Data: Meta Ads Manager exports, 8 Nov – 7 Dec 2026; Google Ads campaign reports (Flawless, Iron and Aminos), 9 Nov – 8 Dec 2026.</p>
 </div>
 </body>
 </html>
